@@ -1,0 +1,387 @@
+Patient Case 1 — Acne / Pimples
+
+Chief Complaint:
+I've been having frequent pimples on my cheeks and forehead. Some of them are painful and leave marks after they heal.
+
+Duration:
+About 1 year
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Used over-the-counter acne cleanser and benzoyl peroxide spot treatment, but the breakouts continue.
+
+
+
+
+Patient Case 2 — Acne Scars
+
+Chief Complaint:
+I have noticeable dents and uneven texture on my cheeks from previous acne. I would like to know if there is a treatment that can improve their appearance.
+
+Duration:
+About 3 years
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Used several acne creams and facial products. Previously had two facial treatments but did not notice much improvement.
+
+
+
+
+Patient Case 3 — Dark Circle
+
+Chief Complaint:
+The skin under my eyes looks darker than the rest of my face. It makes me look tired even when I get enough sleep.
+
+Duration:
+About 2 years
+
+Allergies:
+Fragrances
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Tried several eye creams purchased over the counter.
+
+
+
+
+Patient Case 4 — Eczema
+
+Chief Complaint:
+I have a red, itchy, and sometimes dry patch on my skin. It becomes more noticeable when my skin gets dry.
+
+Duration:
+About 6 months
+
+Allergies:
+None
+
+Current Medications:
+Moisturizing cream
+
+Previous Skin Treatments:
+Used moisturizer and an over-the-counter anti-itch cream with temporary relief.
+
+
+
+
+Patient Case 5 — Enlarged Pores
+
+Chief Complaint:
+The pores on my cheeks and nose look large and noticeable. My skin also becomes oily during the day.
+
+Duration:
+About 2 years
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Used facial cleanser, clay mask, and pore-minimizing products.
+
+
+
+
+
+Patient Case 6 — Facial Redness / Rosacea
+
+Chief Complaint:
+My cheeks frequently become red, especially when I am exposed to heat or when I use certain skincare products. Sometimes there is a mild burning sensation.
+
+Duration:
+About 8 months
+
+Allergies:
+Fragrances
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Stopped using several facial products because they caused irritation.
+
+
+
+
+
+Patient Case 7 — Fine Lines
+
+Chief Complaint:
+I've started noticing fine lines around my eyes and forehead. I would like to know what treatments can help improve my skin appearance.
+
+Duration:
+About 1 year
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Used moisturizer and sunscreen regularly. Tried an over-the-counter retinol product but stopped because of dryness.
+
+
+
+
+Patient Case 8 — Flaky / Dry Skin
+
+Chief Complaint:
+My facial skin is very dry and flaky, especially around my cheeks and nose. Sometimes it feels tight after washing.
+
+Duration:
+About 4 months
+
+Allergies:
+None
+
+Current Medications:
+Moisturizer
+
+Previous Skin Treatments:
+Changed facial cleansers and tried several moisturizers with limited improvement.
+
+
+
+
+
+Patient Case 9 — Hair Loss
+
+Chief Complaint:
+I've noticed increased hair shedding and thinning around the top of my scalp. My hair seems much thinner than it was before.
+
+Duration:
+About 8 months
+
+Allergies:
+None
+
+Current Medications:
+Multivitamin
+
+Previous Skin Treatments:
+Tried anti-hair-loss shampoo and hair supplements.
+
+
+
+
+
+Patient Case 10 — Melasma
+
+Chief Complaint:
+I have dark patches on my cheeks and upper lip. They become more noticeable when I spend time outdoors.
+
+Duration:
+About 1 year
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Used brightening serum and sunscreen. The dark patches improved slightly but returned.
+
+
+
+
+
+
+Patient Case 11 — Mole
+
+Chief Complaint:
+I have a dark mole on my skin that I've had for several years. I would like to have it checked and know if it can be removed.
+
+Duration:
+About 5 years
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+No previous treatment.
+
+
+
+
+
+Patient Case 12 — Psoriasis
+
+Chief Complaint:
+I have a recurring dry and scaly patch on my skin. It sometimes becomes itchy and appears to get worse during certain periods.
+
+Duration:
+About 2 years
+
+Allergies:
+None
+
+Current Medications:
+Moisturizing lotion
+
+Previous Skin Treatments:
+Used moisturizer and an over-the-counter medicated cream.
+
+
+
+
+
+
+Patient Case 13 — Ringworm
+
+Chief Complaint:
+I noticed a round, red, itchy patch on my skin. It has slowly become larger over the past few weeks.
+
+Duration:
+About 3 weeks
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Used an over-the-counter antifungal cream for one week with little improvement.
+
+
+
+
+
+
+Patient Case 14 — Scalp Issues / Dandruff
+
+Chief Complaint:
+My scalp has been very itchy and has a lot of visible flakes. The problem becomes worse when my scalp gets oily.
+
+Duration:
+About 6 months
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Used anti-dandruff shampoo several times a week.
+
+
+
+
+
+Patient Case 15 — Wart
+
+Chief Complaint:
+I have a small rough growth on my finger that has been there for several months. It sometimes becomes uncomfortable when I accidentally touch or rub it. I would like to have it checked and know if it can be removed.
+
+Duration:
+About 6 months
+
+Upload Photo:
+Wart.jpg
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Tried an over-the-counter wart removal solution for a few weeks, but the growth is still present.
+
+
+
+
+
+
+Patient Case 16 — Allergic Reaction
+
+Chief Complaint:
+I developed red, itchy bumps on my skin after using a new skincare product. The area feels irritated and itchy.
+
+Duration:
+About 5 days
+
+Allergies:
+Fragrances
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Stopped using the new skincare product and applied a moisturizer.
+
+
+
+
+
+
+
+
+Patient Case 17 — Sun Damage
+
+Chief Complaint:
+I have several brown spots and uneven pigmentation on my face. They became more noticeable after years of frequent sun exposure.
+
+Duration:
+About 3 years
+
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+Used sunscreen occasionally and tried a brightening serum.
+
+
+
+
+
+
+
+Patient Case 18 — Skin Tag
+
+Chief Complaint:
+I have a small soft skin growth on my neck that has been there for some time. It does not usually hurt, but it sometimes gets irritated when it rubs against my clothes. I would like to have it checked and ask if it can be removed.
+
+Duration:
+About 1 year
+
+Upload Photo:
+Skin_Tags.jpg
+
+Allergies:
+None
+
+Current Medications:
+None
+
+Previous Skin Treatments:
+No previous treatment.
+
+
+

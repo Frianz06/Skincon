@@ -1,0 +1,265 @@
+========================================================
+DERMACARE CLINIC - IMUS, CAVITE
+SERVICE CATALOG (Sample Data for DermaApp Testing)
+========================================================
+
+
+--------------------------------------------------------
+1. GENERAL DERMATOLOGY CONSULTATION
+--------------------------------------------------------
+Clinic: DermaCare Clinic - Imus, Cavite
+Service Name: General Dermatology Consultation
+Category: Consultation
+Specialty: General Dermatology
+Duration: 30 minutes
+
+Description:
+A comprehensive skin consultation with a licensed dermatologist to
+evaluate skin, hair, and nail concerns. The consultation includes
+assessment, diagnosis, treatment recommendations, and prescription
+of medications when appropriate.
+
+Price: 800
+Discount Price (Optional): 700
+Max Daily Slots: 12
+
+Service Instructions:
+Preparation Instructions
+  - Bring any previous medical records or laboratory results related
+    to your skin condition.
+  - Avoid applying heavy makeup or skincare products before your
+    appointment.
+  - Prepare a list of your current medications and allergies.
+
+Aftercare Instructions
+  - Follow the prescribed treatment plan and medications.
+  - Avoid scratching or irritating the affected area.
+  - Schedule a follow-up visit if symptoms persist or worsen.
+
+Contraindications
+  - This consultation is not intended for medical emergencies.
+  - Patients experiencing severe allergic reactions, difficulty
+    breathing, or extensive skin infections should seek immediate
+    emergency medical care.
+
+Service Settings:
+  Requires Prior Consultation: No
+  Featured Service: Yes (Only with Premium or Enterprise Plan)
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Tuesday     : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Wednesday   : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Thursday    : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Friday      : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Saturday    : 09:00 AM - 12:00 PM | Max Bookings: 1 | ~6 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+--------------------------------------------------------
+2. SALICYLIC ACID CHEMICAL PEEL
+--------------------------------------------------------
+Clinic: DermaCare Clinic - Imus, Cavite
+Service Name: Salicylic Acid Chemical Peel
+Category: Procedure
+Specialty: Acne Treatment
+Duration: 45 minutes
+
+Description:
+A superficial chemical peel using salicylic acid to treat acne,
+reduce oiliness, and improve skin texture. Recommended for patients
+with mild to moderate acne or clogged pores.
+
+Price: 1500
+Discount Price (Optional): 1200
+Max Daily Slots: 6
+
+Service Instructions:
+Preparation Instructions
+  - Avoid sun exposure and retinol/exfoliating products for 3 days
+    before the session.
+  - Come with a clean face (no makeup).
+
+Aftercare Instructions
+  - Avoid direct sunlight and use sunscreen (SPF 30+) for at least
+    5 days.
+  - Mild peeling and redness are normal.
+  - Avoid harsh scrubs or active ingredients for 1 week.
+
+Contraindications
+  - Not recommended for patients who are pregnant/breastfeeding.
+  - Not recommended for patients with active skin infections, open
+    wounds, or a known salicylic acid allergy.
+
+Service Settings:
+  Requires Prior Consultation: Yes
+  Featured Service: No
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : Unavailable
+  Tuesday     : 09:00 AM - 03:00 PM | Max Bookings: 1 | ~8 slots
+  Wednesday   : Unavailable
+  Thursday    : 09:00 AM - 03:00 PM | Max Bookings: 1 | ~8 slots
+  Friday      : Unavailable
+  Saturday    : 09:00 AM - 12:00 PM | Max Bookings: 1 | ~4 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+--------------------------------------------------------
+3. MILIA REMOVAL (MANUAL EXTRACTION)
+--------------------------------------------------------
+Clinic: DermaCare Clinic - Imus, Cavite
+Service Name: Milia Removal (Manual Extraction)
+Category: Procedure
+Specialty: General Dermatology
+Duration: 20 minutes
+
+Description:
+Sterile manual extraction of milia (small keratin-filled cysts)
+using a fine needle or comedone extractor. Quick in-clinic procedure
+with minimal downtime.
+
+Price: 800
+Discount Price (Optional): -
+Max Daily Slots: 8
+
+Service Instructions:
+Preparation Instructions
+  - Avoid applying makeup or heavy skincare products on the day of
+    the procedure.
+
+Aftercare Instructions
+  - Keep the treated area clean and dry for 24 hours.
+  - Avoid touching or picking at the site.
+  - Mild redness may occur and should resolve within a day.
+
+Contraindications
+  - Not advised for patients with active cystic acne, keloid-prone
+    skin, or bleeding disorders.
+
+Service Settings:
+  Requires Prior Consultation: No
+  Featured Service: No
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~24 slots
+  Tuesday     : Unavailable
+  Wednesday   : 01:00 PM - 05:00 PM | Max Bookings: 1 | ~12 slots
+  Thursday    : Unavailable
+  Friday      : 09:00 AM - 12:00 PM | Max Bookings: 1 | ~9 slots
+  Saturday    : 09:00 AM - 03:00 PM | Max Bookings: 1 | ~18 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+--------------------------------------------------------
+4. SKIN TAG REMOVAL (CAUTERIZATION)
+--------------------------------------------------------
+Clinic: DermaCare Clinic - Imus, Cavite
+Service Name: Skin Tag Removal (Cauterization)
+Category: Procedure
+Specialty: Skin Surgery
+Duration: 30 minutes
+
+Description:
+Removal of benign skin tags using electrocauterization. Suitable for
+tags on the neck, underarms, or eyelids. Price may vary based on
+number and size of tags.
+
+Price: 1000 (starting price)
+Discount Price (Optional): 850
+Max Daily Slots: 5
+
+Service Instructions:
+Preparation Instructions
+  - Inform the dermatologist of any anticoagulant medications
+    (e.g., aspirin) prior to the procedure.
+
+Aftercare Instructions
+  - Keep the area dry for 48 hours.
+  - A small scab may form and should not be picked.
+  - Avoid sun exposure on treated areas.
+
+Contraindications
+  - Not recommended for patients with active skin infections,
+    uncontrolled diabetes, or those on blood thinners without
+    medical clearance.
+
+Service Settings:
+  Requires Prior Consultation: Yes
+  Featured Service: No
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : Unavailable
+  Tuesday     : Unavailable
+  Wednesday   : 01:00 PM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Thursday    : Unavailable
+  Friday      : 09:00 AM - 01:00 PM | Max Bookings: 1 | ~8 slots
+  Saturday    : Unavailable
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+--------------------------------------------------------
+5. DIODE LASER HAIR REDUCTION (UNDERARM)
+--------------------------------------------------------
+Clinic: DermaCare Clinic - Imus, Cavite
+Service Name: Diode Laser Hair Reduction (Underarm)
+Category: Treatment
+Specialty: Laser & Light Therapy
+Duration: 60 minutes
+
+Description:
+Laser hair reduction treatment targeting underarm hair follicles
+using diode laser technology. Multiple sessions recommended for
+optimal results.
+
+Price: 2500
+Discount Price (Optional): 2000
+Max Daily Slots: 4
+
+Service Instructions:
+Preparation Instructions
+  - Shave the treatment area 24 hours before the session.
+  - Avoid waxing, plucking, or sun exposure for 2 weeks prior.
+
+Aftercare Instructions
+  - Apply soothing gel or aloe vera if irritation occurs.
+  - Avoid hot showers, saunas, and sun exposure for 48 hours.
+  - Use sunscreen on treated areas going forward.
+
+Contraindications
+  - Not suitable for pregnant patients.
+  - Not suitable for patients with active skin infections in the
+    treatment area, or a history of keloid scarring.
+
+Service Settings:
+  Requires Prior Consultation: Yes
+  Featured Service: Yes
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : Unavailable
+  Tuesday     : Unavailable
+  Wednesday   : Unavailable
+  Thursday    : 01:00 PM - 05:00 PM | Max Bookings: 1 | ~4 slots
+  Friday      : Unavailable
+  Saturday    : 09:00 AM - 01:00 PM | Max Bookings: 1 | ~4 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+========================================================
+END OF SERVICE CATALOG
+========================================================

@@ -1,0 +1,15 @@
+.git
+.github
+CLAUDE.md
+.claude/
+backend/vendor/
+backend/.env
+backend/.phpunit.result.cache
+backend/storage/logs/*
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/tests/
+web/node_modules/
+web/dist/
+web/.env

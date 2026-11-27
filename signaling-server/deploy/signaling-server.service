@@ -1,0 +1,22 @@
+# Systemd service for DermaApp Signaling Server
+# Place at: /etc/systemd/system/dermaapp-signaling.service
+# Then: sudo systemctl daemon-reload
+# Then: sudo systemctl enable dermaapp-signaling
+# Then: sudo systemctl start dermaapp-signaling
+
+[Unit]
+Description=DermaApp WebRTC Signaling Server
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/DermaApp/signaling-server
+ExecStart=/usr/bin/node index.js
+Restart=on-failure
+RestartSec=5
+Environment=NODE_ENV=production
+EnvironmentFile=/var/www/DermaApp/signaling-server/.env
+
+[Install]
+WantedBy=multi-user.target

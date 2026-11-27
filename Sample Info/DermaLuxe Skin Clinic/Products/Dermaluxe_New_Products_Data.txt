@@ -1,0 +1,118 @@
+# DermaApp — Product Entries (Inventory Module)
+## Clinic: Dermaluxe Skin Clinic – Imus, Cavite
+
+Notes:
+- Clinic: Dermaluxe Skin Clinic (Unit 105, Anabu Commercial Building, Anabu II-D, Imus City, Cavite 4103)
+- Category values follow the system dropdown (Cleansers, Moisturizers, Sunscreen, Topical Medications)
+- Low Stock Threshold: 15 units for all products
+- Stock Quantity: 0 (to be populated during inventory testing)
+- Cost Price is the unit purchase cost used for purchase orders (PO)
+- Prices are in PHP and are realistic placeholder data for testing
+
+---
+
+## 1. SkinBalance Niacinamide Brightening Serum 5% (30 mL)
+
+| Field | Value |
+|---|---|
+| Clinic | Dermaluxe Skin Clinic – Imus, Cavite |
+| Product Name | SkinBalance Niacinamide Brightening Serum 5% |
+| SKU | SKB-NIA-030ML |
+| Brand | SkinBalance |
+| Category | Moisturizers |
+| Size/Volume | 30 mL |
+| Unit of Measure | ml |
+| Cost Price (₱) | 420.00 |
+| Price (₱) | 699.00 |
+| Discounted Price (₱) | (leave blank) |
+| Stock Quantity | 0 |
+| Low Stock Threshold | 15 |
+
+### Product Settings
+| Setting | Value |
+|---|---|
+| Featured Product | Unchecked |
+| Active (visible to customers) | Checked |
+| Minimum Buyer Age | 12 |
+
+**Description:**
+A lightweight, fragrance-free serum with 5% niacinamide that helps even out skin tone, fade dark spots, and minimize the look of pores. Suitable for normal, combination, and oily skin.
+
+**Ingredients:**
+Water, Niacinamide (5%), Glycerin, Sodium Hyaluronate, Panthenol, Allantoin, Zinc PCA, Phenoxyethanol.
+
+**Usage Instructions:**
+After cleansing, apply 2–3 drops to the face and neck, then follow with moisturizer. Use once daily at first, then twice daily as tolerated. Apply SPF 30+ every morning.
+
+**Warnings & Precautions:**
+For external use only. Avoid the eyes and mucous membranes. Do a patch test before first use. Do not apply to broken or irritated skin. Consult a doctor if pregnant, breastfeeding, or if irritation persists. Keep out of reach of children. Store in a cool, dry place.
+
+**Possible Side Effects:**
+Mild redness, tingling, or dryness. Temporary purging in acne-prone skin. Rarely, allergic reaction.
+
+**Benefits / Pros:**
+Brightens dull skin and evens skin tone
+Fades dark spots and post-acne marks
+Minimizes the appearance of pores
+Helps regulate excess oil
+Lightweight, non-greasy, fragrance-free
+
+**Drawbacks / Cons:**
+Results take 4–8 weeks
+May irritate sensitive skin
+Does not replace sunscreen
+Not effective alone for deep pigmentation such as melasma
+
+---
+
+## 2. AcneCare Clindamycin Topical Solution 1% (30 mL)
+
+| Field | Value |
+|---|---|
+| Clinic | Dermaluxe Skin Clinic – Imus, Cavite |
+| Product Name | AcneCare Clindamycin Topical Solution 1% |
+| SKU | ACC-CLI-030ML |
+| Brand | AcneCare |
+| Category | Topical Medications |
+| Size/Volume | 30 mL |
+| Unit of Measure | ml |
+| Cost Price (₱) | 230.00 |
+| Price (₱) | 385.00 |
+| Discounted Price (₱) | (leave blank) |
+| Stock Quantity | 0 |
+| Low Stock Threshold | 15 |
+
+### Product Settings
+| Setting | Value |
+|---|---|
+| Featured Product | Unchecked |
+| Active (visible to customers) | Checked |
+| Minimum Buyer Age | 12 |
+
+**Description:**
+A topical antibiotic solution containing 1% clindamycin (as clindamycin phosphate) for the treatment of inflammatory acne vulgaris. It reduces acne-causing bacteria and inflammation. For dermatologist use only; to be used as directed by a physician.
+
+**Ingredients:**
+Active: Clindamycin Phosphate equivalent to Clindamycin 1%. Inactive: Isopropyl Alcohol, Propylene Glycol, Purified Water.
+
+**Usage Instructions:**
+Wash and dry the affected area. Apply a thin film to the acne-affected areas twice daily, or as directed by your dermatologist. Use a fresh applicator or clean fingertips and wash hands afterward. Do not exceed the prescribed duration of treatment.
+
+**Warnings & Precautions:**
+For external use only, as prescribed by a dermatologist. Avoid the eyes, mouth, and mucous membranes. Do not use if you have a history of ulcerative colitis, Crohn's disease, or antibiotic-associated colitis. Stop use and consult a doctor if severe or persistent diarrhea occurs. The solution contains alcohol: keep away from fire or flame. Consult a doctor if pregnant or breastfeeding. Prolonged use as the only acne treatment may lead to antibiotic resistance. Keep out of reach of children. Store in a cool, dry place.
+
+**Possible Side Effects:**
+Dryness, burning, stinging, itching, redness, peeling, or oily skin at the application site. Rarely, severe diarrhea or colitis, or an allergic skin reaction.
+
+**Benefits / Pros:**
+Reduces inflammatory acne lesions (papules and pustules)
+Targets acne-causing bacteria
+Quick-drying liquid solution
+Works well when combined with benzoyl peroxide or retinoids as prescribed
+
+**Drawbacks / Cons:**
+Requires dermatologist supervision
+Can cause dryness and irritation, especially from the alcohol base
+Risk of antibiotic resistance if used alone or for long periods
+Not suitable for people with a history of colitis
+Does not treat blackheads or whiteheads on its own

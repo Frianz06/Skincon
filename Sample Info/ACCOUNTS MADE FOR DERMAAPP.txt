@@ -1,0 +1,72 @@
+ACCOUNTS MADE FOR DERMAAPP
+
+Platform Admin:
+admin@dermaapp.com
+6mPZVodxOuw8pgs5R5Aa1!
+
+Patients:
+Kim Ashley Bautista
+bautista.kimashleyy@gmail.com
+Password123.
+
+Karen Angela Carullo (non-existent yet)
+karencarullo00@gmail.com
+Ncst1234!
+
+dermaclient30+patient@gmail.com
+Dermaclient123*
+
+
+DermaCare Imus
+
+1. Owner & Dermatologist:
+Ychicko Frian Legaspi
+Ychickolegaspi@gmail.com
+Ncst1234!
+
+2. Staff - 1
+louiseurbano0@gmail.com
+Ncst1234!
+
+
+
+Dermaluxe Skin Clinic
+dermaclient30@gmail.com
+Dermaclient123*
+
+
+Cavite Skin & Wellness Clinic
+1. Andrew Mendoza
+   Email: andrewmendoza.clinic@gmail.com
+   Password: Demo@12345
+   Role: Clinic Owner
+
+2. Dr. Maria Elena Santos
+   Email: cristalatncst+dr.mariaelenasantos@gmail.com
+   Password: Demo@12345
+   Role: Dermatologist
+
+3. John Rey Villa
+   Email: cristalatncst+johnreyvilla@gmail.com
+   Password: Demo@12345
+   Role: Finance Officer / Custom Role
+
+4. Jennifer Cruz
+   Email: cristalatncst+jennifercruz@gmail.com
+   Password: Demo@12345
+   Role: Administrative assistant / Custom role
+SS
+
+Patient Accounts
+
+1. Sofia Marinez
+   Email: sophiamartinez.patient@gmail.com
+   Password: Demo@12345
+   Role: Patient
+
+2. Cristal Villanueva
+   Email: cristalatncst+cristalvillanueva@gmail.com
+   Password: Demo@12345
+
+
+

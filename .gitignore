@@ -1,0 +1,5 @@
+.github
+signaling-server/node_modules
+
+# phpMyAdmin basic auth
+docker/nginx/.htpasswd

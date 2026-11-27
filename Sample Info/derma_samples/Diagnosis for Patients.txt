@@ -1,0 +1,192 @@
+Patient Case 1 — Acne / Pimples
+
+Condition Name: Acne Vulgaris
+Severity: Moderate
+Description: Multiple inflammatory papules and pustules with scattered comedones noted on the cheeks and forehead. Some lesions show post-inflammatory marks from previous breakouts.
+Recommendations: Maintain a gentle skincare routine and use non-comedogenic moisturizer and sunscreen. Appropriate acne treatment may be considered based on clinical assessment.
+
+
+
+
+
+Patient Case 2 — Acne Scars
+
+Condition Name: Atrophic Acne Scarring
+Severity: Moderate
+Description: Multiple shallow depressed scars and uneven skin texture noted predominantly on both cheeks, consistent with previous inflammatory acne.
+Recommendations: Continue appropriate acne prevention and daily sun protection. Professional scar treatments may be considered after evaluation of scar type and skin condition.
+
+
+
+
+
+Patient Case 3 — Dark Circle
+
+Condition Name: Periorbital Hyperpigmentation
+Severity: Mild
+Description: Bilateral darkening of the skin beneath the eyes with relatively even pigmentation and no visible signs of acute inflammation.
+Recommendations: Use fragrance-free products around the eye area and apply sun protection. Avoid rubbing the eyes and monitor for changes.
+
+
+
+
+
+Patient Case 4 — Eczema
+
+Condition Name: Atopic Dermatitis
+Severity: Mild
+Description: Localized dry, erythematous, and mildly scaly patch with reported itching. No visible signs of secondary infection noted.
+Recommendations: Apply moisturizer regularly, avoid known skin irritants, and use gentle fragrance-free skincare products. Follow prescribed treatment if indicated.
+
+
+
+
+
+Patient Case 5 — Enlarged Pores
+
+Condition Name: Enlarged Facial Pores
+Severity: Mild
+Description: Visible enlarged pores noted around the cheeks and nose with increased facial oiliness during the day. No significant inflammatory lesions observed.
+Recommendations: Use a gentle cleanser and non-comedogenic skincare products. Maintain appropriate sun protection and avoid excessive cleansing or scrubbing.
+
+
+
+
+
+Patient Case 6 — Facial Redness / Rosacea
+
+Condition Name: Rosacea
+Severity: Mild
+Description: Persistent intermittent facial redness predominantly affecting the cheeks, with reported mild burning triggered by heat and certain skincare products.
+Recommendations: Avoid identified triggers and irritating skincare products. Use gentle fragrance-free products and daily broad-spectrum sunscreen.
+
+
+
+
+
+Patient Case 7 — Fine Lines
+
+Condition Name: Facial Fine Lines
+Severity: Mild
+Description: Fine superficial lines noted around the periorbital area and forehead. Mild dryness is also reported following previous retinol use.
+Recommendations: Continue daily sunscreen and moisturizer. Introduce active skincare products gradually and discontinue products that cause significant irritation.
+
+
+
+
+
+Patient Case 8 — Flaky / Dry Skin
+
+Condition Name: Xerosis / Dry Skin
+Severity: Moderate
+Description: Diffuse dryness and fine scaling noted around the cheeks and nose with reported tightness following facial cleansing.
+Recommendations: Use a gentle fragrance-free cleanser and apply moisturizer regularly, particularly after washing. Avoid hot water and harsh exfoliating products.
+
+
+
+
+
+Patient Case 9 — Hair Loss
+
+Condition Name: Diffuse Hair Loss
+Severity: Moderate
+Description: Increased hair shedding with noticeable thinning over the top of the scalp. Further evaluation may be needed to determine the underlying cause.
+Recommendations: Avoid excessive chemical or mechanical hair treatments. Maintain adequate nutrition and follow the dermatologist's recommended evaluation and treatment plan.
+
+
+
+
+
+Patient Case 10 — Melasma
+
+Condition Name: Melasma
+Severity: Moderate
+Description: Symmetrical brown hyperpigmented patches noted on the cheeks and upper lip. Pigmentation appears more prominent following sun exposure.
+Recommendations: Use broad-spectrum sunscreen consistently and minimize direct sun exposure. Continue appropriate pigmentation management as recommended by the dermatologist.
+
+
+
+
+
+Patient Case 11 — Mole
+
+Condition Name: Melanocytic Nevus
+Severity: Mild
+Description: Solitary dark pigmented lesion reported to have been present for several years. Clinical examination is recommended to assess its characteristics and determine whether removal is appropriate.
+Recommendations: Monitor for changes in size, shape, color, or symptoms. Consider professional evaluation before removal.
+
+
+
+
+
+Patient Case 12 — Psoriasis
+
+Condition Name: Plaque Psoriasis
+Severity: Moderate
+Description: Localized recurrent erythematous plaque with dry scaling and intermittent itching. Symptoms reportedly worsen during certain periods.
+Recommendations: Maintain regular moisturization and avoid scratching or irritating the affected area. Follow the dermatologist's treatment plan and monitor for recurrence.
+
+
+
+
+
+Patient Case 13 — Ringworm
+
+Condition Name: Tinea Corporis
+Severity: Moderate
+Description: Annular erythematous and scaly lesion with gradual peripheral enlargement and associated itching, clinically suggestive of a superficial fungal infection.
+Recommendations: Keep the affected area clean and dry and avoid sharing towels or clothing. Follow appropriate antifungal treatment as clinically indicated.
+
+
+
+
+
+Patient Case 14 — Scalp Issues / Dandruff
+
+Condition Name: Seborrheic Dermatitis
+Severity: Moderate
+Description: Scalp examination shows diffuse flaky scaling with mild irritation. Symptoms are reported to worsen when the scalp becomes oily.
+Recommendations: Continue an appropriate anti-dandruff/medicated shampoo as directed. Avoid excessive scratching and monitor for persistent inflammation.
+
+
+
+
+
+Patient Case 15 — Wart
+
+Condition Name: Verruca Vulgaris (Common Wart)
+Severity: Mild
+Description: Small, rough, well-defined papule observed on the finger, consistent with a common wart. Previous over-the-counter treatment produced limited improvement.
+Recommendations: Avoid picking or cutting the lesion. Discuss appropriate treatment options with the dermatologist if the lesion persists or becomes bothersome.
+
+
+
+
+
+Patient Case 16 — Allergic Reaction
+
+Condition Name: Allergic Contact Dermatitis
+Severity: Moderate
+Description: Localized erythematous and pruritic papules developed following use of a new skincare product. Findings are consistent with a possible contact reaction.
+Recommendations: Avoid the suspected product and other fragranced skincare products. Use gentle fragrance-free moisturizer and monitor for worsening symptoms.
+
+
+
+
+Patient Case 17 — Sun Damage
+
+Condition Name: Solar Lentigines / Sun-Induced Hyperpigmentation
+Severity: Mild
+Description: Multiple flat brown macules and uneven pigmentation noted on sun-exposed facial areas, consistent with chronic sun exposure.
+Recommendations: Apply broad-spectrum sunscreen daily and practice consistent sun protection. Discuss appropriate pigmentation treatment options during follow-up.
+
+
+
+
+
+Patient Case 18 — Skin Tag
+
+Condition Name: Acrochordon (Skin Tag)
+Severity: Mild
+Description: Small, soft, flesh-colored pedunculated growth noted on the neck. Lesion is generally asymptomatic but occasionally becomes irritated due to friction from clothing.
+Recommendations: Avoid repeatedly rubbing or pulling the lesion. Removal may be considered if clinically appropriate or if it becomes persistently irritated.

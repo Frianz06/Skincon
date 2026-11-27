@@ -1,0 +1,130 @@
+DERMAAPP - ONLINE CONSULTATION TEST SCENARIOS
+================================================
+
+
+ACNE BREAKOUT SCENARIO
+================================================
+
+Chief Complaint:
+I've been having frequent acne breakouts on my face for the past few months, and the over-the-counter products I've tried haven't helped much.
+
+Timeline: About a month
+
+Image: Please refer to the images provided.
+
+Medication 1
+Medication: Adapalene 0.1% Gel
+Dosage: Thin layer
+Frequency: Once daily at bedtime
+Duration: 4 weeks
+Type: Topical
+Instructions: Apply a thin layer to the affected acne-prone areas at night. Avoid the eyes, lips, and broken skin. Use sunscreen during the day.
+
+
+SKIN ALLERGY SCENARIO
+================================================
+
+Patient: Karen Angela Carullo
+Dermatologist: Dr. Ychicko Frian Legaspi
+Consultation Type: Online Chat
+Scheduled: Sep 7, 2026, 9:00 AM
+
+----------------------------------------
+BOOKING DETAILS
+----------------------------------------
+
+Chief Complaint:
+I noticed red, itchy rashes on the back of my right hand that started about 4 days ago. There's mild swelling and small bumps that feel warm to the touch. It gets itchier at night and slightly worse after I use dishwashing soap or hand sanitizer. No fever, but I'm concerned it might be an allergic reaction.
+
+Timeline: Less than a week
+
+Medical History (Optional):
+- Any allergies?: None
+- Current medications: (none entered)
+- Previous skin treatments: (none entered)
+
+----------------------------------------
+CHAT CONVERSATION
+----------------------------------------
+
+Karen Angela Carullo:
+Good morning, Dr. Legaspi! Thank you for accepting my consultation.
+
+Dr. Ychicko Frian Legaspi:
+Good morning, Karen! No problem at all. I've reviewed your chief complaint — the rash on the back of your right hand. Can you tell me a bit more about how it looks right now?
+
+Karen Angela Carullo:
+It's still red and slightly raised, with tiny bumps clustered together. The skin around it feels a bit dry and tight too.
+
+Dr. Ychicko Frian Legaspi:
+I see. Does it feel painful, or mostly itchy?
+
+Karen Angela Carullo:
+Mostly itchy, especially at night. It's not really painful unless I scratch it too much.
+
+Dr. Ychicko Frian Legaspi:
+Understood. You mentioned it gets worse after using dishwashing soap or hand sanitizer — do you notice the reaction happening quickly after contact, like within minutes, or more gradually over a few hours?
+
+Karen Angela Carullo:
+More gradually, usually a few hours after. It doesn't happen immediately.
+
+Dr. Ychicko Frian Legaspi:
+That's helpful. Based on the pattern you're describing — location, gradual onset after contact with soap and sanitizer, and nighttime itching — this looks consistent with contact dermatitis, likely irritant or mild allergic type. Could you upload a clear photo of the affected area so I can confirm?
+
+Karen Angela Carullo:
+Sure, uploading it now.
+
+[Karen uploads a photo]
+
+Dr. Ychicko Frian Legaspi:
+Thank you, this confirms what I suspected. The redness and small bumps are typical of contact dermatitis. I'll recommend a mild topical corticosteroid cream and a fragrance-free moisturizer. Please avoid direct contact with dishwashing soap and alcohol-based sanitizers for now — use gloves if needed.
+
+Karen Angela Carullo:
+Got it, thank you so much! Should I follow up if it doesn't improve?
+
+Dr. Ychicko Frian Legaspi:
+Yes, if there's no improvement within 5-7 days, or if it worsens, please book a follow-up consultation so we can reassess. Take care, Karen!
+
+Karen Angela Carullo:
+Will do. Thank you, Doctor!
+
+----------------------------------------
+DIAGNOSIS FORM
+----------------------------------------
+
+Condition Name: Contact Dermatitis
+
+Severity: Mild
+
+Description:
+Patient presents with erythema and small papules on the dorsal aspect of the right hand, onset approximately 4 days prior to consultation. Skin appears dry with mild tightness around the affected area. Symptoms are pruritic, worsening at night, with gradual onset several hours after contact with dishwashing soap and alcohol-based hand sanitizer. No fever or signs of systemic involvement. Clinical presentation and photo review are consistent with irritant/mild allergic contact dermatitis.
+
+Recommendations:
+Prescribe mild topical corticosteroid cream (e.g., hydrocortisone 1%) applied to affected area twice daily. Recommend fragrance-free, hypoallergenic moisturizer to restore skin barrier. Advise patient to avoid direct contact with dishwashing soap and alcohol-based sanitizers; use protective gloves when handling household chemicals. Follow-up recommended if no improvement within 5-7 days or if condition worsens.
+
+Follow-up Date: 09/14/2026
+
+----------------------------------------
+PRESCRIPTION FORM
+----------------------------------------
+
+Medication 1
+Medication: Hydrocortisone Cream
+Dosage: 1%
+Frequency: Twice daily
+Duration: 7 days
+Type: Topical
+Instructions: Apply a thin layer to the affected area on the back of the right hand after cleaning and drying the skin. Avoid contact with eyes. Do not apply to broken or open skin. Wash hands before and after application unless the hands are the treatment site.
+
+Medication 2 (Add Another Medication)
+Medication: Fragrance-Free Moisturizer (Emollient Cream)
+Dosage: N/A
+Frequency: 2-3 times daily, or as needed
+Duration: Ongoing
+Type: Topical
+Instructions: Apply generously to affected and surrounding skin to restore moisture barrier. Can be used in between hydrocortisone applications.
+
+Valid Until: 09/14/2026
+
+Notes:
+Patient advised to avoid direct contact with dishwashing soap and alcohol-based hand sanitizers. Use protective gloves when handling household chemicals. Return for follow-up if no improvement within 5-7 days or if symptoms worsen.

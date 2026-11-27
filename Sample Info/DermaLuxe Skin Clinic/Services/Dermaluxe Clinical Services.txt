@@ -1,0 +1,63 @@
+========================================================
+DERMALUXE SKIN CLINIC - IMUS, CAVITE
+SERVICE CATALOG (Sample Data for DermaApp Testing)
+========================================================
+
+
+--------------------------------------------------------
+1. HAIR & SCALP TREATMENT
+--------------------------------------------------------
+Clinic: Dermaluxe Skin Clinic - Imus, Cavite
+Service Name: Hair & Scalp Treatment
+Category: Treatment
+Specialty: Hair & Scalp
+Duration: 60 minutes
+
+Description:
+A scalp care session that begins with a scalp assessment, followed by
+a deep-cleansing exfoliation, a targeted treatment serum, and a
+relaxing scalp massage. Helps with dandruff, excess oil, scalp
+buildup, itchiness, and hair thinning concerns.
+
+Price: 1800
+Discount Price (Optional): 1500
+Max Daily Slots: 8
+
+Service Instructions:
+Preparation Instructions
+  - Come with unwashed or lightly styled hair.
+  - Avoid hair coloring or chemical treatments within 7 days before
+    the session.
+  - Inform the dermatologist of any scalp conditions, allergies, or
+    current hair and scalp products you are using.
+
+Aftercare Instructions
+  - Avoid washing your hair for 4-6 hours after the treatment.
+  - Use a mild shampoo for the next wash.
+  - Avoid heat styling and harsh hair products for 24 hours.
+
+Contraindications
+  - Not recommended for patients with open wounds, active scalp
+    infections, or severe scalp inflammation.
+  - Patients with these conditions need a consultation first.
+
+Service Settings:
+  Requires Prior Consultation: Yes
+  Featured Service: No
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Tuesday     : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Wednesday   : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Thursday    : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Friday      : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Saturday    : 09:00 AM - 12:00 PM | Max Bookings: 1 | ~3 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+========================================================
+END OF SERVICE CATALOG
+========================================================

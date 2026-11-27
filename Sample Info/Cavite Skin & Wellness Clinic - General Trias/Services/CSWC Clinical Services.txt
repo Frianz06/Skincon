@@ -1,0 +1,300 @@
+========================================================
+CAVITE SKIN & WELLNESS CLINIC (CSWC)
+SERVICE CATALOG (Sample Data for DermaApp Testing)
+========================================================
+
+NOTE ON DERMATOLOGIST ASSIGNMENT:
+CSWC currently has no dermatologist assigned in the system (only
+Clinic Owner Frian Legaspi and Staff Cristal Villanueva). Since
+services likely need a dermatologist tied to the clinic to be
+fully bookable/testable end-to-end (especially "Requires Prior
+Consultation" services), you may want to assign a dermatologist to
+CSWC before running booking-flow test cases. Flag if this should be
+handled first — otherwise this batch can still be entered as-is for
+now.
+
+NOTE ON CATEGORY/SPECIALTY VARIETY:
+To maximize distinct test case coverage and avoid duplicating
+DermaCare Imus's service lineup, this batch leans toward different
+specialties. Specialty values below have been corrected to match
+the actual system dropdown (General Dermatology, Cosmetic
+Dermatology, Acne Treatment, Anti-Aging, Laser & Light Therapy,
+Facial Treatments, Hair & Scalp, Nail Care, Skin Surgery, Pediatric
+Dermatology), and Category values match the system dropdown
+(Consultation, Procedure, Treatment).
+
+--------------------------------------------------------
+1. AESTHETIC SKIN CONSULTATION
+--------------------------------------------------------
+Clinic: Cavite Skin & Wellness Clinic
+Service Name: Aesthetic Skin Consultation
+Category: Consultation
+Specialty: Cosmetic Dermatology
+Duration: 30 minutes
+
+Description:
+A dedicated consultation focused on cosmetic and aesthetic skin
+concerns such as pigmentation, fine lines, acne scarring, and
+uneven skin tone. Includes skin assessment and a personalized
+treatment plan recommendation.
+
+Price: 750
+Discount Price (Optional): 650
+Max Daily Slots: 10
+
+Service Instructions:
+Preparation Instructions
+  - Come with a clean face, free of makeup or heavy skincare
+    products.
+  - Bring a list of current skincare products and any known
+    allergies.
+  - Avoid sun exposure and exfoliating treatments 3 days prior.
+
+Aftercare Instructions
+  - Follow the recommended treatment plan and product
+    recommendations.
+  - Schedule follow-up sessions as advised by the dermatologist.
+
+Contraindications
+  - This consultation is not intended for medical emergencies.
+  - Patients with active severe infections or open wounds on the
+    face should seek appropriate medical treatment first.
+
+Service Settings:
+  Requires Prior Consultation: No
+  Featured Service: Yes (Only with Premium or Enterprise Plan)
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Tuesday     : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Wednesday   : Unavailable
+  Thursday    : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Friday      : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~16 slots
+  Saturday    : 09:00 AM - 01:00 PM | Max Bookings: 1 | ~8 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+--------------------------------------------------------
+2. WART REMOVAL (CRYOTHERAPY)
+--------------------------------------------------------
+Clinic: Cavite Skin & Wellness Clinic
+Service Name: Wart Removal (Cryotherapy)
+Category: Procedure
+Specialty: Skin Surgery
+Duration: 20 minutes
+
+Description:
+Removal of common skin warts using liquid nitrogen cryotherapy,
+freezing and destroying the affected tissue. A quick in-clinic
+procedure typically requiring 1-3 sessions depending on wart size
+and location.
+
+Price: 900 (starting price)
+Discount Price (Optional): 750
+Max Daily Slots: 8
+
+Service Instructions:
+Preparation Instructions
+  - Avoid applying lotion or oil to the affected area on the day
+    of the procedure.
+  - Inform the dermatologist if you are pregnant or have poor
+    circulation in the treatment area.
+
+Aftercare Instructions
+  - A blister may form at the treated site; do not pop or pick at
+    it.
+  - Keep the area clean and covered with a bandage for 24-48
+    hours.
+  - Avoid soaking the area (swimming, long baths) until fully
+    healed.
+
+Contraindications
+  - Not recommended for patients with poor circulation, diabetes
+    with neuropathy, or active skin infections at the site.
+  - Not recommended for patients with a known cold sensitivity
+    disorder (e.g., cryoglobulinemia).
+
+Service Settings:
+  Requires Prior Consultation: Yes
+  Featured Service: No
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : Unavailable
+  Tuesday     : 09:00 AM - 03:00 PM | Max Bookings: 1 | ~18 slots
+  Wednesday   : Unavailable
+  Thursday    : 09:00 AM - 03:00 PM | Max Bookings: 1 | ~18 slots
+  Friday      : Unavailable
+  Saturday    : 09:00 AM - 12:00 PM | Max Bookings: 1 | ~9 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+--------------------------------------------------------
+3. MELASMA & PIGMENTATION TREATMENT
+--------------------------------------------------------
+Clinic: Cavite Skin & Wellness Clinic
+Service Name: Melasma & Pigmentation Treatment
+Category: Treatment
+Specialty: Facial Treatments
+Duration: 45 minutes
+
+Description:
+A targeted in-clinic treatment combining topical depigmenting
+agents and gentle exfoliation to address melasma, sun spots, and
+post-inflammatory hyperpigmentation. Recommended as a multi-session
+treatment plan for best results.
+
+Price: 1800
+Discount Price (Optional): 1500
+Max Daily Slots: 5
+
+Service Instructions:
+Preparation Instructions
+  - Avoid sun exposure and retinol/exfoliating products for 5 days
+    before the session.
+  - Disclose current pregnancy status, as some depigmenting agents
+    are not recommended during pregnancy.
+
+Aftercare Instructions
+  - Strict daily sunscreen (SPF 50) use is required after
+    treatment.
+  - Avoid direct sun exposure for at least 1 week.
+  - Mild flaking or sensitivity is normal for the first few days.
+
+Contraindications
+  - Not recommended for patients who are pregnant or breastfeeding.
+  - Not recommended for patients with active dermatitis or open
+    lesions in the treatment area.
+
+Service Settings:
+  Requires Prior Consultation: Yes
+  Featured Service: Yes
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : Unavailable
+  Tuesday     : Unavailable
+  Wednesday   : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~10 slots
+  Thursday    : Unavailable
+  Friday      : 09:00 AM - 05:00 PM | Max Bookings: 1 | ~10 slots
+  Saturday    : Unavailable
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+--------------------------------------------------------
+4. SCALP & HAIR LOSS CONSULTATION
+--------------------------------------------------------
+Clinic: Cavite Skin & Wellness Clinic
+Service Name: Scalp & Hair Loss Consultation
+Category: Consultation
+Specialty: Hair & Scalp
+Duration: 30 minutes
+
+Description:
+A focused consultation to assess hair thinning, hair loss patterns,
+and scalp conditions such as dandruff or folliculitis. Includes
+scalp examination and a personalized management plan, with
+referral for further treatment sessions if needed.
+
+Price: 850
+Discount Price (Optional): -
+Max Daily Slots: 8
+
+Service Instructions:
+Preparation Instructions
+  - Avoid washing hair with heavy styling products on the day of
+    the consultation.
+  - Bring any relevant photos showing progression of hair loss or
+    scalp concerns, if available.
+
+Aftercare Instructions
+  - Follow the prescribed scalp care routine or medications.
+  - Schedule a follow-up visit in 4-6 weeks to monitor progress.
+
+Contraindications
+  - This consultation is not intended for medical emergencies.
+  - Patients with signs of severe scalp infection or open wounds
+    should seek immediate treatment.
+
+Service Settings:
+  Requires Prior Consultation: No
+  Featured Service: No
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : 01:00 PM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Tuesday     : Unavailable
+  Wednesday   : 01:00 PM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Thursday    : Unavailable
+  Friday      : 01:00 PM - 05:00 PM | Max Bookings: 1 | ~8 slots
+  Saturday    : 09:00 AM - 12:00 PM | Max Bookings: 1 | ~6 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+--------------------------------------------------------
+5. CARBON LASER PEEL (FACIAL REJUVENATION)
+--------------------------------------------------------
+Clinic: Cavite Skin & Wellness Clinic
+Service Name: Carbon Laser Peel (Facial Rejuvenation)
+Category: Treatment
+Specialty: Laser & Light Therapy
+Duration: 40 minutes
+
+Description:
+A laser-assisted facial treatment using a carbon lotion mask and
+Q-switch laser to minimize pore appearance, reduce mild acne, and
+improve overall skin texture and radiance. Also known as a
+"Hollywood Peel."
+
+Price: 2200
+Discount Price (Optional): 1900
+Max Daily Slots: 4
+
+Service Instructions:
+Preparation Instructions
+  - Avoid sun exposure, waxing, or exfoliating treatments 1 week
+    before the session.
+  - Come with a clean face, free of makeup.
+
+Aftercare Instructions
+  - Skin may appear slightly flushed immediately after; this
+    typically resolves within a few hours.
+  - Use sunscreen (SPF 30+) daily following treatment.
+  - Avoid harsh actives (retinol, strong acids) for 3-5 days.
+
+Contraindications
+  - Not suitable for pregnant patients.
+  - Not suitable for patients with active acne breakouts, open
+    wounds, or a history of keloid scarring in the treatment area.
+  - Not recommended for patients with a known sensitivity to laser
+    treatments.
+
+Service Settings:
+  Requires Prior Consultation: Yes
+  Featured Service: Yes
+  Active (available for booking): Yes
+
+Weekly Availability Schedule:
+  Sunday      : Unavailable
+  Monday      : Unavailable
+  Tuesday     : Unavailable
+  Wednesday   : Unavailable
+  Thursday    : 09:00 AM - 01:00 PM | Max Bookings: 1 | ~6 slots
+  Friday      : Unavailable
+  Saturday    : 01:00 PM - 05:00 PM | Max Bookings: 1 | ~6 slots
+
+  Note: ~Slots = (time range / service duration) x Max Bookings
+
+
+========================================================
+END OF SERVICE CATALOG
+========================================================

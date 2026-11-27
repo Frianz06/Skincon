@@ -1,0 +1,248 @@
+Patient Case 1 — Acne / Pimples
+
+Medication: Benzoyl Peroxide
+Dosage: 2.5%
+Frequency: Once daily
+Duration: 8 weeks
+Type: Topical
+Instructions: Apply a thin layer to acne-prone areas as directed. Avoid contact with eyes and irritated skin.
+Valid Until: 03/08/2027
+Notes: Monitor for dryness or irritation.
+
+
+
+
+Patient Case 2 — Acne Scars
+
+Medication: Adapalene
+Dosage: 0.1%
+Frequency: Once nightly
+Duration: 8 weeks
+Type: Topical
+Instructions: Apply a thin layer to the affected facial area as directed. Use moisturizer and sunscreen regularly.
+Valid Until: 11/08/2026
+Notes: Gradual improvement may require continued treatment and follow-up.
+
+
+
+
+Patient Case 3 — Dark Circle
+
+Medication: Caffeine Eye Cream
+Dosage: 1%
+Frequency: Once daily
+Duration: 8 weeks
+Type: Topical
+Instructions: Apply a small amount around the under-eye area while avoiding direct contact with the eyes.
+Valid Until: 03/08/2027
+Notes: Use fragrance-free products because of reported fragrance allergy.
+
+
+
+
+Patient Case 4 — Eczema
+
+Medication: Hydrocortisone Cream
+Dosage: 1%
+Frequency: Once to twice daily
+Duration: 7 days
+Type: Topical
+Instructions: Apply a thin layer to affected areas as directed. Continue regular moisturizing.
+Valid Until: 15/09/2026
+Notes: Reassess if symptoms persist or worsen.
+
+
+
+
+Patient Case 5 — Enlarged Pores
+
+Medication: Niacinamide
+Dosage: 5%
+Frequency: Once daily
+Duration: 8 weeks
+Type: Topical
+Instructions: Apply a thin layer to clean, dry facial skin. Use non-comedogenic moisturizer and sunscreen.
+Valid Until: 03/08/2027
+Notes: Monitor skin tolerance.
+
+
+
+
+Patient Case 6 — Facial Redness / Rosacea
+
+Medication: Azelaic Acid
+Dosage: 15%
+Frequency: Once daily
+Duration: 8 weeks
+Type: Topical
+Instructions: Apply a thin layer to affected areas as directed. Avoid known skincare triggers and irritating products.
+Valid Until: 03/11/2026
+Notes: Use fragrance-free skincare products.
+
+
+
+
+Patient Case 7 — Fine Lines
+
+Medication: Tretinoin Cream
+Dosage: 0.025%
+Frequency: Once nightly
+Duration: 8 weeks
+Type: Topical
+Instructions: Apply a small amount to clean, dry skin as directed. Use moisturizer and daily sunscreen.
+Valid Until: 03/11/2026
+Notes: Introduce gradually if irritation occurs.
+
+
+
+
+Patient Case 8 — Flaky / Dry Skin
+
+Medication: Ceramide Moisturizer
+Dosage: Apply as directed
+Frequency: Twice daily
+Duration: 4 weeks
+Type: Topical
+Instructions: Apply generously to clean skin, especially after washing. Avoid harsh cleansers and hot water.
+Valid Until: 08/10/2026
+Notes: Use fragrance-free moisturizer.
+
+
+
+
+Patient Case 9 — Hair Loss
+
+Medication: Minoxidil
+Dosage: 5%
+Frequency: Once daily
+Duration: 12 weeks
+Type: Topical
+Instructions: Apply to the affected scalp area as directed. Wash hands after application.
+Valid Until: 01/12/2026
+Notes: Follow-up recommended to assess response and possible underlying causes of hair loss.
+
+
+
+
+Patient Case 10 — Melasma
+
+Medication: Hydroquinone Cream
+Dosage: 4%
+Frequency: Once nightly
+Duration: 8 weeks
+Type: Topical
+Instructions: Apply a thin layer to affected pigmented areas as directed. Use broad-spectrum sunscreen every day.
+Valid Until: 03/11/2026
+Notes: Monitor for irritation or changes in pigmentation.
+
+
+
+
+Patient Case 11 — Mole
+
+Medication: None
+Dosage: N/A
+Frequency: N/A
+Duration: N/A
+Type: Other
+Instructions: No medication prescribed. Continue observation and return for evaluation as advised.
+Valid Until: 08/10/2026
+Notes: Lesion should be monitored for changes in size, shape, color, or symptoms.
+
+
+
+
+Patient Case 12 — Psoriasis
+
+Medication: Calcipotriol Cream
+Dosage: 0.005%
+Frequency: Once daily
+Duration: 8 weeks
+Type: Topical
+Instructions: Apply a thin layer to affected areas as directed. Continue regular moisturizing.
+Valid Until: 03/11/2026
+Notes: Monitor scaling, redness, and recurrence.
+
+
+
+
+Patient Case 13 — Ringworm
+
+Medication: Clotrimazole Cream
+Dosage: 1%
+Frequency: Twice daily
+Duration: 2–4 weeks
+Type: Topical
+Instructions: Apply to the affected area and surrounding skin as directed. Keep the area clean and dry.
+Valid Until: 06/10/2026
+Notes: Follow-up if the lesion continues to enlarge or does not improve.
+
+
+
+
+Patient Case 14 — Scalp Issues / Dandruff
+
+Medication: Ketoconazole Shampoo
+Dosage: 2%
+Frequency: Twice weekly
+Duration: 4 weeks
+Type: Topical
+Instructions: Apply to the scalp, leave as directed, then rinse thoroughly. Avoid scratching the scalp.
+Valid Until: 06/10/2026
+Notes: Continue scalp care according to dermatologist's instructions.
+
+
+
+
+Patient Case 15 — Wart
+
+Medication: Salicylic Acid Solution
+Dosage: 17%
+Frequency: Once daily
+Duration: 6 weeks
+Type: Topical
+Instructions: Apply only to the wart as directed and avoid surrounding healthy skin.
+Valid Until: 20/10/2026
+Notes: Follow-up recommended because previous over-the-counter treatment had limited improvement.
+
+
+
+
+Patient Case 16 — Allergic Reaction
+
+Medication: Hydrocortisone Cream
+Dosage: 1%
+Frequency: Once to twice daily
+Duration: 5 days
+Type: Topical
+Instructions: Apply a thin layer to the affected area as directed. Discontinue the suspected skincare product.
+Valid Until: 13/09/2026
+Notes: Avoid fragranced products due to reported fragrance allergy.
+
+
+
+
+Patient Case 17 — Sun Damage
+
+Medication: Broad-Spectrum Sunscreen
+Dosage: SPF 50+
+Frequency: Every morning / Reapply as directed
+Duration: Ongoing
+Type: Topical
+Instructions: Apply generously to exposed skin and reapply during prolonged outdoor exposure.
+Valid Until: 08/12/2026
+Notes: Consistent sun protection is important for preventing further pigmentation.
+
+
+
+
+Patient Case 18 — Skin Tag
+
+Medication: None
+Dosage: N/A
+Frequency: N/A
+Duration: N/A
+Type: Other
+Instructions: No medication prescribed. Avoid pulling, cutting, or repeatedly irritating the lesion.
+Valid Until: 08/10/2026
+Notes: Removal may be considered following professional evaluation.

@@ -1,0 +1,673 @@
+1. General Dermatology Consultation
+
+Service Name:
+General Dermatology Consultation
+
+Category:
+Consultation
+
+Specialty:
+General Dermatology
+
+Duration (minutes):
+45
+
+Description:
+A professional consultation to assess concerns involving the skin, hair, nails, or other dermatological conditions and determine the appropriate treatment plan.
+
+Price:
+₱800
+
+Preparation Instructions:
+Prepare a list of current medications, skincare products, allergies, previous treatments, and relevant medical history.
+
+Aftercare Instructions:
+Follow the dermatologist's recommended treatment plan and instructions. Schedule follow-up consultations when advised.
+
+Contraindications:
+Consultation is generally available to all patients. Inform the clinic in advance about urgent symptoms or conditions requiring immediate medical attention.
+
+
+
+
+
+
+2. Acne Treatment
+
+Service Name:
+Acne Treatment
+
+Category:
+Acne Care
+
+Specialty:
+Acne & Acne Scars
+
+Duration (minutes):
+60
+
+Description:
+A dermatologist-guided treatment designed to manage acne breakouts and improve the overall condition of acne-prone skin.
+
+Price:
+₱2,500
+
+Preparation Instructions:
+Avoid picking or squeezing active acne. Inform the dermatologist about current acne medications and skincare products.
+
+Aftercare Instructions:
+Keep the skin clean, use recommended skincare products, apply sunscreen, and avoid picking or squeezing treated areas.
+
+Contraindications:
+Treatment may be postponed for patients with severe skin irritation, active skin infection, open wounds, or other conditions that make treatment unsuitable.
+
+
+
+
+
+
+3. Acne Facial
+
+Service Name:
+Acne Facial
+
+Category:
+Acne Care
+
+Specialty:
+Acne & Acne Scars
+
+Duration (minutes):
+60
+
+Description:
+A facial treatment focused on cleansing, gentle exfoliation, and extraction to help manage acne-prone and congested skin.
+
+Price:
+₱1,900
+
+Preparation Instructions:
+Avoid aggressive exfoliation or other irritating treatments before the procedure. Inform the provider about active skin irritation.
+
+Aftercare Instructions:
+Use a gentle cleanser and moisturizer, apply sunscreen, and avoid picking or squeezing the skin.
+
+Contraindications:
+May not be appropriate for severely inflamed acne, active skin infections, open wounds, or significant skin irritation.
+
+
+
+
+
+
+4. Chemical Peel
+
+Service Name:
+Chemical Peel
+
+Category:
+Skin Rejuvenation
+
+Specialty:
+Cosmetic Dermatology
+
+Duration (minutes):
+45
+
+Description:
+Controlled application of a chemical solution to improve selected skin concerns such as acne, pigmentation, and uneven skin texture.
+
+Price:
+₱2,500
+
+Preparation Instructions:
+Consultation required. Inform the dermatologist about medications, previous treatments, history of cold sores, and tendency to scar.
+
+Aftercare Instructions:
+Use moisturizer as directed, apply sunscreen daily, and avoid picking or peeling the treated skin.
+
+Contraindications:
+May not be suitable for active skin infections, open wounds, severe skin irritation, or certain medications and skin conditions. Suitability must be assessed by the dermatologist.
+
+
+
+
+
+
+5. Acne Scar Treatment
+
+Service Name:
+Acne Scar Treatment
+
+Category:
+Scar Management
+
+Specialty:
+Acne & Acne Scars
+
+Duration (minutes):
+90
+
+Description:
+A dermatologist-selected treatment designed to reduce the appearance of acne scars and improve uneven skin texture.
+
+Price:
+₱4,500
+
+Preparation Instructions:
+Consultation and skin assessment are required. Inform the dermatologist about previous scar treatments and current skincare products.
+
+Aftercare Instructions:
+Keep the treated area clean, use recommended moisturizer and sunscreen, and avoid picking or rubbing the skin.
+
+Contraindications:
+Treatment may be postponed for active skin infections, open wounds, severe inflammation, or other conditions identified during assessment.
+
+
+
+
+
+
+6. Microneedling
+
+Service Name:
+Microneedling
+
+Category:
+Skin Rejuvenation
+
+Specialty:
+Acne & Acne Scars
+
+Duration (minutes):
+60
+
+Description:
+A minimally invasive procedure using controlled microscopic punctures to stimulate the skin's natural repair process and collagen production.
+
+Price:
+₱4,500
+
+Preparation Instructions:
+Consultation is required. Avoid irritating skincare products as instructed and inform the dermatologist about medications and existing skin conditions.
+
+Aftercare Instructions:
+Use gentle skincare products, keep the skin clean, apply sunscreen, and avoid unnecessary touching of the treated area.
+
+Contraindications:
+Not recommended for active skin infections, open wounds, severe inflammatory skin conditions, or areas with active lesions.
+
+
+
+
+
+
+7. RF Microneedling
+
+Service Name:
+RF Microneedling
+
+Category:
+Skin Rejuvenation
+
+Specialty:
+Cosmetic Dermatology
+
+Duration (minutes):
+90
+
+Description:
+A combination treatment using microneedling and radiofrequency energy to improve selected concerns involving skin texture, scars, and skin firmness.
+
+Price:
+₱6,500
+
+Preparation Instructions:
+Complete a dermatologist assessment before treatment. Inform the provider about medical conditions, medications, implanted devices, and previous procedures.
+
+Aftercare Instructions:
+Follow the prescribed skincare routine, protect the skin from excessive sun exposure, and use sunscreen as instructed.
+
+Contraindications:
+May not be suitable for active infections, open wounds, certain implanted electronic devices, or other conditions identified during consultation.
+
+
+
+
+
+
+8. Laser Toning
+
+Service Name:
+Laser Toning
+
+Category:
+Pigmentation Treatment
+
+Specialty:
+Pigmentation & Skin Rejuvenation
+
+Duration (minutes):
+45
+
+Description:
+A laser-based treatment commonly used to improve selected pigmentation concerns and uneven skin tone.
+
+Price:
+₱3,500
+
+Preparation Instructions:
+Avoid excessive sun exposure and tanning. Inform the dermatologist about medications, recent procedures, and skincare products.
+
+Aftercare Instructions:
+Apply sunscreen regularly, avoid excessive sun exposure, and use gentle skincare products.
+
+Contraindications:
+May not be suitable for active skin infections, open wounds, severe irritation, or recent tanning. Final suitability should be determined by the dermatologist.
+
+
+
+
+
+9. Fractional CO₂ Laser
+
+Service Name:
+Fractional CO₂ Laser
+
+Category:
+Laser Skin Resurfacing
+
+Specialty:
+Acne & Acne Scars
+
+Duration (minutes):
+90
+
+Description:
+A fractional laser resurfacing procedure used for selected acne scars, uneven skin texture, and other skin concerns.
+
+Price:
+₱10,000
+
+Preparation Instructions:
+Dermatologist assessment is required. Inform the dermatologist about medications, previous procedures, history of cold sores, and tendency to scar.
+
+Aftercare Instructions:
+Follow wound and skincare instructions carefully, keep the treated area clean, use recommended products, and protect the skin from sun exposure.
+
+Contraindications:
+May not be suitable for active infections, open wounds, severe skin inflammation, recent tanning, or certain medications and medical conditions.
+
+
+
+
+
+
+10. IPL Photofacial
+
+Service Name:
+IPL Photofacial
+
+Category:
+Light-Based Skin Treatment
+
+Specialty:
+Pigmentation & Skin Rejuvenation
+
+Duration (minutes):
+45
+
+Description:
+A light-based treatment used for selected concerns such as pigmentation, redness, and sun-related skin changes.
+
+Price:
+₱3,500
+
+Preparation Instructions:
+Avoid tanning and excessive sun exposure. Inform the dermatologist about medications and recent cosmetic treatments.
+
+Aftercare Instructions:
+Apply sunscreen, avoid excessive sun exposure and heat, and do not pick or scratch treated areas.
+
+Contraindications:
+May not be appropriate for recently tanned skin, active skin infections, open wounds, or conditions that increase sensitivity to light.
+
+
+
+
+
+
+11. HydraFacial
+
+Service Name:
+HydraFacial
+
+Category:
+Facial Treatment
+
+Specialty:
+Cosmetic Dermatology
+
+Duration (minutes):
+60
+
+Description:
+A multi-step facial treatment that combines cleansing, exfoliation, extraction, and hydration to improve the appearance and feel of the skin.
+
+Price:
+₱2,500
+
+Preparation Instructions:
+Avoid aggressive exfoliation before treatment. Inform the provider about active skin irritation or open wounds.
+
+Aftercare Instructions:
+Use gentle skincare products, keep the skin moisturized, and apply sunscreen.
+
+Contraindications:
+May need to be postponed for active skin infections, open wounds, severe irritation, or significant inflammatory skin conditions.
+
+
+
+
+
+
+12. Diamond Peel / Microdermabrasion
+
+Service Name:
+Diamond Peel / Microdermabrasion
+
+Category:
+Exfoliation
+
+Specialty:
+Cosmetic Dermatology
+
+Duration (minutes):
+45
+
+Description:
+A non-invasive exfoliation treatment that removes superficial dead skin cells to improve skin smoothness and overall appearance.
+
+Price:
+₱1,500
+
+Preparation Instructions:
+Avoid aggressive exfoliation and irritating skincare products before treatment as instructed.
+
+Aftercare Instructions:
+Keep the skin moisturized, use sunscreen, and temporarily avoid harsh exfoliating products.
+
+Contraindications:
+May not be suitable for active acne inflammation, open wounds, skin infections, or severely irritated skin.
+
+
+
+
+
+
+13. Mole Removal
+
+Service Name:
+Mole Removal
+
+Category:
+Minor Dermatologic Procedure
+
+Specialty:
+General Dermatology
+
+Duration (minutes):
+60
+
+Description:
+Removal of selected moles after dermatological assessment to determine the appropriate removal method.
+
+Price:
+₱2,500
+
+Preparation Instructions:
+Dermatologist assessment is required. Inform the dermatologist about medications, allergies, and relevant medical history.
+
+Aftercare Instructions:
+Keep the wound clean and protected. Follow the clinic's wound-care and dressing instructions.
+
+Contraindications:
+A mole may not be suitable for cosmetic removal if it shows concerning characteristics or requires further examination or biopsy.
+
+
+
+
+
+
+14. Wart Removal
+
+Service Name:
+Wart Removal
+
+Category:
+Minor Dermatologic Procedure
+
+Specialty:
+General Dermatology
+
+Duration (minutes):
+45
+
+Description:
+A dermatologist-selected procedure used to remove or treat warts after proper assessment.
+
+Price:
+₱1,500
+
+Preparation Instructions:
+Have the lesion assessed by a dermatologist. Inform the provider if the area is bleeding, infected, or irritated.
+
+Aftercare Instructions:
+Keep the treated area clean and protected. Avoid picking or scratching the treated area.
+
+Contraindications:
+Treatment may be postponed for active infection, significant bleeding, open wounds, or lesions requiring further diagnostic assessment.
+
+
+
+
+
+
+15. Skin Tag Removal
+
+Service Name:
+Skin Tag Removal
+
+Category:
+Minor Dermatologic Procedure
+
+Specialty:
+General Dermatology
+
+Duration (minutes):
+30
+
+Description:
+Removal of selected benign skin tags using an appropriate dermatological procedure.
+
+Price:
+₱1,000
+
+Preparation Instructions:
+Dermatologist assessment is required to confirm that the growth is appropriate for removal.
+
+Aftercare Instructions:
+Keep the treated area clean and protected according to the clinic's instructions.
+
+Contraindications:
+The procedure may be postponed if the lesion is inflamed, infected, bleeding, or requires further diagnostic assessment.
+
+
+
+
+
+
+16. Phototherapy
+
+Service Name:
+Phototherapy
+
+Category:
+Medical Dermatology
+
+Specialty:
+General Dermatology
+
+Duration (minutes):
+30
+
+Description:
+A controlled light treatment used under medical supervision for selected dermatological conditions.
+
+Price:
+₱1,500
+
+Preparation Instructions:
+Inform the dermatologist about medications or conditions that may increase sensitivity to light.
+
+Aftercare Instructions:
+Follow the prescribed treatment schedule and skincare instructions. Protect the skin from unnecessary sun exposure.
+
+Contraindications:
+May not be suitable for patients with certain photosensitive conditions, medications that increase light sensitivity, or other contraindications identified by the dermatologist.
+
+
+
+
+
+
+17. Hair & Scalp Treatment
+
+Service Name:
+Hair & Scalp Treatment
+
+Category:
+Hair & Scalp Care
+
+Specialty:
+Hair & Scalp Dermatology
+
+Duration (minutes):
+60
+
+Description:
+A dermatologist-guided service for assessing and managing selected hair-loss and scalp concerns.
+
+Price:
+₱2,500
+
+Preparation Instructions:
+Prepare information about the duration of hair loss, medications, hair products, and previous treatments.
+
+Aftercare Instructions:
+Follow the recommended scalp and hair-care routine and use prescribed treatments as directed.
+
+Contraindications:
+Treatment may be postponed if there is an active scalp infection, open wound, severe inflammation, or other condition requiring medical assessment first.
+
+
+
+
+
+
+18. PRP Treatment
+
+Service Name:
+PRP Treatment
+
+Category:
+Regenerative / Aesthetic Treatment
+
+Specialty:
+Hair & Scalp Dermatology
+
+Duration (minutes):
+90
+
+Description:
+A procedure that uses platelet-rich plasma prepared from the patient's own blood for selected dermatologist-guided skin or hair applications.
+
+Price:
+₱7,000
+
+Preparation Instructions:
+Inform the dermatologist about medications, allergies, bleeding-related concerns, and relevant medical history.
+
+Aftercare Instructions:
+Follow injection-site care instructions, avoid unnecessary touching of the treated area, and follow the dermatologist's recommended skincare or hair-care routine.
+
+Contraindications:
+May not be suitable for certain blood disorders, active infections, significant bleeding concerns, or other conditions identified during medical assessment.
+
+
+
+
+
+
+19. Botulinum Toxin Treatment
+
+Service Name:
+Botulinum Toxin Treatment
+
+Category:
+Injectable Aesthetic Treatment
+
+Specialty:
+Cosmetic Dermatology
+
+Duration (minutes):
+60
+
+Description:
+An injectable treatment used for selected cosmetic or medical indications following professional assessment.
+
+Price:
+₱8,000
+
+Preparation Instructions:
+Consultation and assessment are required. Inform the dermatologist about medications, allergies, previous injectable treatments, and relevant medical history.
+
+Aftercare Instructions:
+Follow the dermatologist's post-treatment instructions and avoid unnecessary manipulation of injection sites.
+
+Contraindications:
+May not be suitable for individuals with certain neuromuscular conditions, infection at the intended injection site, or known hypersensitivity to the product.
+
+
+
+
+
+
+20. Dermal Filler
+
+Service Name:
+Dermal Filler
+
+Category:
+Injectable Aesthetic Treatment
+
+Specialty:
+Cosmetic Dermatology
+
+Duration (minutes):
+90
+
+Description:
+An injectable treatment using dermal filler to address selected cosmetic concerns and restore or enhance volume in specific areas.
+
+Price:
+₱18,000
+
+Preparation Instructions:
+Consultation is required. Discuss allergies, medications, previous fillers, medical history, and desired treatment outcomes with the dermatologist.
+
+Aftercare Instructions:
+Follow the provider's instructions and avoid unnecessary pressure or manipulation of treated areas.
+
+Contraindications:
+May not be suitable for active skin infections, significant inflammation at the treatment site, known allergies to the filler components, or certain medical conditions.
